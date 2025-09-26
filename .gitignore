@@ -1,0 +1,10 @@
+*.log
+*.tmp
+*.env
+*.exe
+*.dll
+**/debug/
+**/bin/
+!/apache/*.log
+!/dist/**/tmp*
+
